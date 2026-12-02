@@ -6,33 +6,48 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <title>Feliz Navidad | Seguridad GPMTY</title>
+
   <meta name="description" content="Gracias por tu profesionalismo y compromiso este año; mis mejores deseos de éxito y bienestar para el que comienza.">
+
   <meta name="robots" content="index,follow,max-image-preview:large">
+
   <link rel="canonical" href="https://azoloeta-max.github.io/">
 
-  <!-- Configuración de miniatura para WhatsApp -->
+  <!-- MINIATURA PARA WHATSAPP -->
+
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_MX">
   <meta property="og:url" content="https://azoloeta-max.github.io/">
   <meta property="og:site_name" content="Seguridad GPMTY">
+
   <meta property="og:title" content="Feliz Navidad | Seguridad GPMTY">
+
   <meta property="og:description" content="Gracias por tu profesionalismo y compromiso este año; mis mejores deseos de éxito y bienestar para el que comienza.">
+
   <meta property="og:image" content="https://azoloeta-max.github.io/miniatura-navidad-2026.jpg">
+
   <meta property="og:image:secure_url" content="https://azoloeta-max.github.io/miniatura-navidad-2026.jpg">
+
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1731">
   <meta property="og:image:height" content="909">
+
   <meta property="og:image:alt" content="Navidad en Galería Plaza Monterrey: árbol iluminado, Santa Claus y casita de jengibre.">
 
-  <!-- Vista previa para otras plataformas -->
+  <!-- VISTA PREVIA EN OTRAS PLATAFORMAS -->
+
   <meta name="twitter:card" content="summary_large_image">
+
   <meta name="twitter:title" content="Feliz Navidad | Seguridad GPMTY">
+
   <meta name="twitter:description" content="Gracias por tu profesionalismo y compromiso este año; mis mejores deseos de éxito y bienestar para el que comienza.">
+
   <meta name="twitter:image" content="https://azoloeta-max.github.io/miniatura-navidad-2026.jpg">
 
   <meta name="theme-color" content="#08182c">
 
   <style>
+
     * {
       box-sizing: border-box;
     }
@@ -49,7 +64,8 @@
       padding: 24px 14px;
       color: #fff0d4;
       background: linear-gradient(145deg, #061327, #122e49);
-      font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+      font: 16px/1.5 system-ui, -apple-system,
+            "Segoe UI", Arial, sans-serif;
       text-align: center;
     }
 
@@ -66,7 +82,8 @@
     }
 
     h1 {
-      font: 700 clamp(1.65rem, 4.7vw, 2.75rem)/1.17 Georgia, 'Times New Roman', serif;
+      font: 700 clamp(1.65rem, 4.7vw, 2.75rem)/1.17
+            Georgia, 'Times New Roman', serif;
       margin: 20px 0 8px;
       color: #ffe5ad;
     }
@@ -91,19 +108,33 @@
       outline-offset: 4px;
     }
 
-    /* Mensaje de redirección automática */
+    /* CUENTA REGRESIVA */
+
     .redirect-note {
       margin: 15px 0 0;
       font-size: 0.9rem;
       color: #e9d5af;
     }
 
+    /* FIRMA */
+
+    footer {
+      margin-top: 28px;
+      font-size: 12px;
+      color: #c6b6a1;
+      opacity: 0.8;
+      text-align: center;
+    }
+
   </style>
+
 </head>
 
 <body>
 
   <main>
+
+    <!-- IMAGEN NAVIDEÑA -->
 
     <img
       src="miniatura-navidad-2026.jpg"
@@ -112,14 +143,18 @@
       alt="Navidad en Galería Plaza Monterrey"
     >
 
+    <!-- MENSAJE PRINCIPAL -->
+
     <h1>
       Felices fiestas a todo el equipo Galería Plaza.
-      Gracias por su compromiso, compañerismo y gran esfuerzo
-      durante este año; mis mejores deseos para ustedes
-      y sus familias.
+      Gracias por su compromiso, compañerismo y gran
+      esfuerzo durante este año; mis mejores deseos
+      para ustedes y sus familias.
     </h1>
 
     <p>Seguridad y Prevención de Riesgos</p>
+
+    <!-- BOTÓN DE ACCESO -->
 
     <a
       class="boton"
@@ -129,32 +164,49 @@
       Entrar
     </a>
 
-    <!-- Cuenta regresiva -->
+    <!-- CUENTA REGRESIVA -->
+
     <p
       id="redirectNote"
       class="redirect-note"
-      aria-live="polite"
+      aria-live="off"
     >
       Redireccionando:
-      <span id="secondsLeft">5</span> segundos.
+      <span id="secondsLeft">15</span> segundos.
     </p>
+
+    <!-- FIRMA DEL AUTOR -->
+
+    <footer>
+      By Alfonso Zoloeta
+    </footer>
 
   </main>
 
-  <!-- Redirección automática -->
+  <!-- REDIRECCIÓN AUTOMÁTICA -->
+
   <script>
+
     (() => {
+
+      // URL ORIGINAL DE GOOGLE APPS SCRIPT
 
       const DESTINO =
         'https://script.google.com/macros/s/AKfycbwWv1WI8zUUjXVs251OxslIdo7MLcrpjwADnvwe6-XaLfcG1BRDKLC6hU4p7a8bsq3O/exec';
 
+      // TIEMPO DE ESPERA EN SEGUNDOS
+
       const SEGUNDOS_ESPERA = 15;
+
+      // ELEMENTOS DE LA CUENTA REGRESIVA
 
       const indicador = document.getElementById('secondsLeft');
 
       let restantes = SEGUNDOS_ESPERA;
 
       indicador.textContent = String(restantes);
+
+      // ACTUALIZAR CONTADOR CADA SEGUNDO
 
       const reloj = window.setInterval(() => {
 
@@ -169,6 +221,8 @@
 
       }, 1000);
 
+      // REDIRECCIÓN AUTOMÁTICA
+
       window.setTimeout(() => {
 
         window.clearInterval(reloj);
@@ -178,7 +232,7 @@
       }, SEGUNDOS_ESPERA * 1000);
 
     })();
-        <footer>By Alfonso Zoloeta</footer>
+
   </script>
 
 </body>
